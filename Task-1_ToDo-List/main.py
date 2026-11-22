@@ -22,7 +22,7 @@ Display all tasks'''
 tasks = []
 
 while True:
-    choice = input("Enter 1 to add, 2 to view, 3 to exit, 4 to remove, 5 to mark as completed: ")
+    choice = input("Enter 1 to add ➕, 2 to view👀, 3 to exit👋, 4 to remove❌, 5 to mark as completed✔️: ")
 
     if choice == "1":
         task = input("Enter task: ").strip()
@@ -45,7 +45,7 @@ while True:
                 print(f"{index}. {task['title']} - {status}")
 
     elif choice == "3":
-        print("Goodbye!")
+        print("Goodbye!❤️👍")
         break
 
     elif choice == "4":
