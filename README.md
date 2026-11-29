@@ -25,7 +25,8 @@ A simple command-line To-Do List application built using Python as part of my Co
 1. Install Python.
 2. Clone or download this repository.
 3. Open the project folder in VS Code or a terminal.
-4. Run the following command:
+4. Navigate to the `Task-1_ToDo-List` folder.
+5. Run the following command:
 
 ```bash
 python main.py
@@ -39,4 +40,3 @@ Through this project, I practised Python lists, dictionaries, loops, conditional
 
 **CodSoft – Python Programming Internship**  
 November 2026
-
