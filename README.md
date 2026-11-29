@@ -1,6 +1,6 @@
 # CodSoft Python Internship Tasks
 
-Hi, I am Ganga, a final year Computer Science student from Bidar.
+Hi, I am Gangambika, a final year Computer Science student from Bidar.
 
 This repository has the 3 tasks I completed during my CodSoft Python Programming Internship (November 2026). I built all of them in Python and ran them in the terminal.
 
